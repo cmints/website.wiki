@@ -3,4 +3,7 @@
 
 # Updating guideline
 - Remove [analytics script](https://github.com/Manvel/cmints-website/blob/master/theme/layouts/partials/head/analytics.ejs)
+```bash
+git rm theme/layouts/partials/head/analytics.ejs
+```
 - Remove analytics include from [website](https://github.com/Manvel/cmints-website/blob/master/theme/layouts/partials/head/main.ejs) and [slides](https://github.com/Manvel/cmints-website/blob/master/theme/layouts/presentation/layout.ejs).
