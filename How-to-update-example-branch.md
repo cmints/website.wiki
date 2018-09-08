@@ -6,4 +6,8 @@
 ```bash
 git rm theme/layouts/partials/head/analytics.ejs
 ```
-- Remove analytics include from [theme/layouts/partials/head/main.ejs](https://github.com/Manvel/cmints-website/blob/master/theme/layouts/partials/head/main.ejs) and [theme/layouts/presentation/layout.ejs](https://github.com/Manvel/cmints-website/blob/master/theme/layouts/presentation/layout.ejs).
+- Remove analytics include from [website](https://github.com/Manvel/cmints-website/blob/master/theme/layouts/partials/head/main.ejs) and [slides](https://github.com/Manvel/cmints-website/blob/master/theme/layouts/presentation/layout.ejs).
+```bash
+vim theme/layouts/partials/head/main.ejs
+vim theme/layouts/presentation/layout.ejs
+```
